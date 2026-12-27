@@ -1,0 +1,21 @@
+# Canada Housing, Starson v. Swayze & PHIPA Lock-Box Autonomy Kit (CC0-1.0)
+> Zero-PII CC0 toolkit covering Charter ss. 7/15, Starson v. Swayze (2003 SCC 32), Ontario HCCA & CCB stays, provincial Human Rights Codes, BC RAA / AB AGTA SDMA, Ontario PHIPA lock-box & s. 6.2 audit logs, Moore v. BC, and contractor audits.
+
+## Quick Links
+- [Live Offline Web App](https://xrw3331.github.io/canada-housing-and-phipa-autonomy-kit/)
+- [Public Google Doc Guide](https://docs.google.com/document/d/103-s7hyfU4rMb01srozznxp74YN9-An0IT-e4xmsn0Y/edit)
+- [Full Free-AI Paste Pack](packs/canada-housing-and-phipa-autonomy-kit-full.md)
+- [Structured Rulebook YAML](rules/canada-housing-and-phipa-autonomy-kit.yaml)
+- [JSON Database](database/canada-housing-and-phipa-autonomy-kit-db.json)
+
+## Templates
+- [1. Single-Room & Anti-Bullying RA](templates/01-single-room-and-anti-bullying-ra.md)
+- [2. Menu/Service Parity & T-60m](templates/02-menu-service-parity-and-t60m-hold.md)
+- [3. PAD & AI-Scribe Audit](templates/03-pad-and-ai-scribe-audit-demand.md)
+- [4. School Anti-Baiting & SDMA](templates/04-school-anti-baiting-and-sdma.md)
+- [5. Staff Liability & Fraud OPSEC](templates/05-staff-liability-and-whistleblower-opsec.md)
+- [6. Zero-Battery Wallet Card](templates/06-printable-zero-battery-wallet-card.md)
+
+## Companion Hubs
+- [Universal Institutional Autonomy Shield v2.2](https://xrw3331.github.io/institutional-autonomy-shield/)
+- [NYC Shelter Rights Kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/)

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "kit_name": "canada-housing-and-phipa-autonomy-kit",
+  "jurisdiction_code": "CA",
+  "jurisdiction_name": "Canada",
+  "last_verified": "2026-12-27",
+  "license": "CC0-1.0",
+  "audio_consent_rule": "ONE-PARTY participant (Criminal Code s. 184(2)(a)) — still prefer written accommodation requests & PHIPA/PIPEDA logs.",
+  "advocacy_contact": "ARCH Disability Law Centre (ON): 416-482-8255 | Ontario IPC: 800-387-0073 | Disability Alliance BC",
+  "housing_statutes": [
+    "Provincial Human Rights Codes (ON HRC, BC HRC, AB AHRA, QC Charter) — duty to accommodate disability to the point of UNDUE HARDSHIP (non-congregate/single-room shelter or hotel RA & anti-reprisal)",
+    "Peer-harassment separation requests tied directly to disability-accommodation & municipal shelter-standards obligations",
+    "Canadian Charter of Rights and Freedoms ss. 7 (life, liberty, security) & 15 (equality)"
+  ],
+  "psych_and_ai_statutes": [
+    "Starson v. Swayze, 2003 SCC 32 — Supreme Court of Canada upholds capable patient's right to refuse psychiatric medication",
+    "Ontario Health Care Consent Act, 1996 (HCCA s. 4(2)) — presumed capacity, mandatory Rights Advice, and automatic Consent and Capacity Board (CCB) stay before non-emergency treatment",
+    "Ontario PHIPA s. 20(2) \"Lock-Box\" Consent Directive (IPC PHIPA Decision 144) — block estranged relatives & unauthorized units from accessing EHR",
+    "Ontario PHIPA O. Reg. 329/04 s. 6.2 — mandatory EHR electronic access/view/edit audit logs (30-day access + AI-scribe raw-input & QC Law 25 / PIPEDA alignment)"
+  ],
+  "education_and_sdma_statutes": [
+    "Moore v. British Columbia (Education), 2012 SCC 61 — meaningful access to education as a core equality right",
+    "BC Representation Agreement Act (RAA s. 7/9) & Alberta Adult Guardianship & Trustee Act (AGTA) — statutory Supported Decision-Making over plenary guardianship"
+  ],
+  "employee_non_indemnification": "Misfeasance in public office, provincial College complaints (CPSO/CNO/OCSWSSW) for falsified documentation, and IPC breach/audit-log enforcement orders.",
+  "whistleblower_pathway": "Provincial Auditors General, Municipal Ombudsmen (e.g., Ombudsman Toronto), and CRA Charities Directorate (canada.ca) for nonprofit contractor skimming or meal/service divergence.",
+  "decision_matrix": [
+    {
+      "scenario": "Unsafe congregate shelter / peer bullying -> single-room RA",
+      "hook": "Provincial HRC (undue hardship) + Charter s. 15",
+      "channels": "Written single-room RA + anti-reprisal notice; copy municipal Ombudsman",
+      "evidence": "Dated email, clinician letter, peer-incident notes"
+    },
+    {
+      "scenario": "Forced psychiatric medication / capacity dispute",
+      "hook": "Starson v. Swayze (2003 SCC 32) + ON HCCA s. 4(2) / CCB",
+      "channels": "Demand Rights Advice + CCB / provincial tribunal review BEFORE meds",
+      "evidence": "Written refusal, capacity objection, baseline notes"
+    },
+    {
+      "scenario": "Snooping relatives or AI-scribe chart fabrication",
+      "hook": "ON PHIPA s. 20(2) lock-box + O. Reg. 329/04 s. 6.2 + QC Law 25",
+      "channels": "Place lock-box directive + 30-day EHR audit-log & AI-ASR demand",
+      "evidence": "Privacy-office receipt, IPC escalation backup"
+    },
+    {
+      "scenario": "Shelter menu/service divergence or nonprofit self-dealing",
+      "hook": "Municipal funding agreement + Auditor General / CRA Charities",
+      "channels": "Confidential tip to Auditor General / Ombudsman / CRA Charities",
+      "evidence": "Posted menu, dated tray photos, contract name"
+    },
+    {
+      "scenario": "K-12 disability failure or guardianship push",
+      "hook": "Moore v. BC (2012 SCC 61) + BC RAA / AB AGTA SDMA",
+      "channels": "Written accommodation/MDR notice + T-60m hold + SDMA transition plan",
+      "evidence": "IEP/ISP logs, prior bullying reports"
+    }
+  ],
+  "companion_google_doc": "https://docs.google.com/document/d/103-s7hyfU4rMb01srozznxp74YN9-An0IT-e4xmsn0Y/edit",
+  "companion_pages_url": "https://xrw3331.github.io/canada-housing-and-phipa-autonomy-kit/"
+}
